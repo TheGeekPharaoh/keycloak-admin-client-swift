@@ -24,7 +24,7 @@ Add the package to your `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "TheGeekPharaoh/keycloak-admin-client-swift.git", from: "1.0.0")
+    .package(url: "https://github.com/TheGeekPharaoh/keycloak-admin-client-swift.git", from: "1.0.0")
 ]
 ```
 

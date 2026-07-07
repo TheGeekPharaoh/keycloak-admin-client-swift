@@ -1,0 +1,25 @@
+.DS_Store
+/.build
+/Packages
+xcuserdata/
+DerivedData/
+/.swiftpm/
+.swiftpm/configuration/registries.json
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+.netrc
+/.vscode/
+/.github/
+
+# Ignore everything in the .kiro directory by default
+.kiro/**/*
+
+# But do NOT ignore your workspace steering files
+!.kiro/steering/
+!.kiro/steering/**/*.md
+
+# And do NOT ignore your executable specifications
+!.kiro/specs/
+!.kiro/specs/**/*.md
+
+/JavaSource/
+/.idea/
